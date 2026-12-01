@@ -379,3 +379,12 @@ setupWeb3Form('event-form', 'event-status', '.event-submit', 'Děkujeme! Přihl�
     strip.style.transform = 'translateY(-' + (stepsBefore * 38) + 'px)';
   }, 700);
 })();
+
+// Dočasné bloky (např. pozvánka na veletrh) s data-hide-after se po daném datu samy skryjí.
+(function () {
+  const now = new Date();
+  document.querySelectorAll('[data-hide-after]').forEach((el) => {
+    const end = new Date(el.getAttribute('data-hide-after'));
+    if (!isNaN(end) && now > end) el.hidden = true;
+  });
+})();
