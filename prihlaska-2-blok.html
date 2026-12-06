@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Pacifico&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=216">
+<link rel="stylesheet" href="css/styles.css?v=217">
 </head>
 <body>
 
@@ -60,6 +60,7 @@
       <p class="pricing-intro pricing-intro-large"><strong>Přihlásit se můžete do 18. 12. 2026.</strong></p>
       <div class="section-cta-link course-jump">
         <a href="#prihlaska" class="btn btn-navy">Přejít k přihlášce ↓</a>
+        <a href="#rozvrh" class="btn btn-outline-green">Rozvrh a termíny</a>
       </div>
 
       <h2 class="section-title center">Co je součástí 2. bloku</h2>
@@ -287,6 +288,83 @@
     </div>
   </section>
 
+  <!-- ROZVRH 2. BLOKU -->
+  <section class="section pricing" id="rozvrh">
+    <div class="container">
+      <h2 class="section-title center">Rozvrh 2. bloku</h2>
+      <p class="pricing-intro pricing-intro-full">Časy lekcí zůstávají stejné jako v 1. bloku. Matematika a český jazyk probíhají <strong>1× TÝDNĚ</strong>, seberozvoj má společná setkání <strong>1× MĚSÍČNĚ</strong>.</p>
+
+      <table class="pricing-table">
+        <thead>
+          <tr>
+            <th>Předmět</th>
+            <th>Den</th>
+            <th>Čas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><i class="dot dot-mat"></i> Matematika</td>
+            <td>Úterý</td>
+            <td>14:30–15:30 nebo 16:50–17:50</td>
+          </tr>
+          <tr>
+            <td><i class="dot dot-cesky"></i> Český jazyk</td>
+            <td>Úterý</td>
+            <td>15:40–16:40 nebo 18:00–19:00</td>
+          </tr>
+          <tr>
+            <td><i class="dot dot-sebe"></i> Seberozvoj</td>
+            <td>Pátek, 1× měsíčně</td>
+            <td>14:30–16:30 nebo 16:45–18:45</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p class="pricing-intro pricing-intro-full">V kalendáři níže najdete i termíny workshopu pro rodiče a webináře (po rozkliknutí dne zobrazíte podrobnosti). V týdnu, kdy není výuka, mají žáci na doma připravený cvičný test.</p>
+
+      <div class="month-calendar" id="month-calendar">
+        <div class="month-calendar-nav">
+          <button type="button" class="month-calendar-arrow" id="mc-prev" aria-label="Předchozí měsíc">‹</button>
+          <h3 class="month-calendar-label" id="mc-label">Leden 2027</h3>
+          <button type="button" class="month-calendar-arrow" id="mc-next" aria-label="Další měsíc">›</button>
+        </div>
+        <div class="month-calendar-legend">
+          <span class="month-calendar-legend-item legend-mat"><i class="dot dot-mat"></i>Matematika</span>
+          <span class="month-calendar-legend-item legend-cesky"><i class="dot dot-cesky"></i>Český jazyk</span>
+          <span class="month-calendar-legend-item legend-sebe"><i class="dot dot-sebe"></i>Seberozvoj</span>
+          <span class="month-calendar-legend-item legend-domaci"><i class="dot dot-domaci"></i>Cvičný test</span>
+          <span class="month-calendar-legend-item legend-workshop"><i class="dot dot-workshop"></i>Workshop pro rodiče</span>
+          <span class="month-calendar-legend-item legend-webinar"><i class="dot dot-webinar"></i>Webinář</span>
+        </div>
+        <div class="month-calendar-weekdays">
+          <span>Po</span><span>Út</span><span>St</span><span>Čt</span><span>Pá</span><span>So</span><span>Ne</span>
+        </div>
+        <div class="month-calendar-grid" id="mc-grid"></div>
+        <div class="month-calendar-detail" id="mc-detail" hidden></div>
+      </div>
+
+      <h3 class="section-title center">Konkrétní termíny</h3>
+
+      <details class="schedule-detail schedule-detail-mat">
+        <summary>Matematika – zobrazit konkrétní termíny</summary>
+        <p>12. 1., 19. 1., 2. 2., 9. 2., 23. 2., 2. 3., 9. 3., 16. 3., 30. 3., 6. 4. 2027 – vždy 14:30–15:30 nebo 16:50–17:50.</p>
+        <p>V týdnech, kdy nejsou společné lekce z matematiky ani češtiny, mají žáci na doma připravený cvičný didaktický test (vyznačeno žlutě v kalendáři výše).</p>
+      </details>
+
+      <details class="schedule-detail schedule-detail-cesky">
+        <summary>Český jazyk – zobrazit konkrétní termíny</summary>
+        <p>12. 1., 19. 1., 2. 2., 9. 2., 23. 2., 2. 3., 9. 3., 16. 3., 30. 3., 6. 4. 2027 – vždy 15:40–16:40 nebo 18:00–19:00.</p>
+        <p>V týdnech, kdy nejsou společné lekce z matematiky ani češtiny, mají žáci na doma připravený cvičný didaktický test (vyznačeno žlutě v kalendáři výše).</p>
+      </details>
+
+      <details class="schedule-detail schedule-detail-sebe">
+        <summary>Seberozvoj – zobrazit konkrétní termíny</summary>
+        <p>8. 1., 5. 2., 5. 3., 2. 4. 2027 – vždy 14:30–16:30 nebo 16:45–18:45.</p>
+      </details>
+    </div>
+  </section>
+
   <!-- PŘIHLÁŠKA -->
   <section class="section signup" id="prihlaska">
     <div class="container signup-inner">
@@ -386,6 +464,11 @@
   </div>
 </footer>
 
+<script>
+  // Kalendář na této stránce ukazuje jen 2. blok (leden – duben 2027).
+  window.KALENDAR_MONTHS = [{ y: 2027, m: 1 }, { y: 2027, m: 2 }, { y: 2027, m: 3 }, { y: 2027, m: 4 }];
+</script>
+<script src="js/kalendar.js?v=18"></script>
 <script src="js/script.js?v=38"></script>
     <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "59c64e8c221041169a8c36f78ec50ab4"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

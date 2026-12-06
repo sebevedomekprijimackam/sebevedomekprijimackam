@@ -1885,7 +1885,7 @@ strong > em {
   .pricing-table th, .pricing-table td { padding-left: 8px; padding-right: 8px; font-size: 0.8rem; }
   .pricing-table tbody td:last-child, .pricing-table tfoot td:last-child { white-space: normal; }
 }
-.course-jump { margin-bottom: 44px; }
+.course-jump { margin-bottom: 44px; display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
 .course-placeholder { min-height: 55vh; }
 .course-placeholder .pricing-intro { margin-bottom: 32px; }
 @media (max-width: 760px) {
