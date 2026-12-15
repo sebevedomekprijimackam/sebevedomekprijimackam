@@ -19,6 +19,14 @@
   var fieldCena = form.querySelector('input[name="Cena celkem"]');
   var prvniVolny = null;
 
+  // Přihlášky na termín končí v neděli předchozího týdne (data-prihlasky-do), pak se termín sám zavře.
+  rows.forEach(function (row) {
+    if (new Date() <= new Date(row.getAttribute('data-prihlasky-do') + 'T23:59:59')) return;
+    row.classList.add('session-option-past');
+    row.querySelectorAll('input').forEach(function (c) { c.checked = false; c.disabled = true; });
+    row.querySelector('.term-deadline').textContent = 'Přihlašování ukončeno';
+  });
+
   function kc(n) {
     return String(n).replace(/\B(?=(\d{3})+$)/g, ' ') + ' Kč';
   }
@@ -113,6 +121,7 @@
     boxes.forEach(function (b) { b.checked = false; });
     setTimeout(prepocitat, 0);
   });
-  prvniVolny = document.querySelector('tr[data-termin] input');
+  prvniVolny = document.querySelector('tr[data-termin] input:not(:disabled)');
+  if (!prvniVolny) form.querySelector('.signup-submit').disabled = true;
   prepocitat();
 })();
